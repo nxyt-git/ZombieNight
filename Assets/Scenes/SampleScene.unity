@@ -183,6 +183,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Gun
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 401b682f808689f408428d1993b21c97, type: 3}
+      propertyPath: m_TagString
+      value: Gun
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -193,6 +197,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 401b682f808689f408428d1993b21c97, type: 3}
       insertIndex: -1
       addedObject: {fileID: 99204452}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 401b682f808689f408428d1993b21c97, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 99204453}
   m_SourcePrefab: {fileID: 100100000, guid: 401b682f808689f408428d1993b21c97, type: 3}
 --- !u!1 &99204447 stripped
 GameObject:
@@ -248,6 +255,27 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!135 &99204453
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 99204447}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.1
+  m_Center: {x: -0.006639407, y: -0.00007506227, z: -0.0026952466}
 --- !u!1 &202158240
 GameObject:
   m_ObjectHideFlags: 0
@@ -399,7 +427,8 @@ Transform:
   m_LocalPosition: {x: -0.021701813, y: 0.79533625, z: 0.010572672}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children:
+  - {fileID: 1409900255}
   m_Father: {fileID: 373984715}
   m_LocalEulerAnglesHint: {x: 11.447, y: -90, z: 0}
 --- !u!114 &330585547
@@ -888,6 +917,7 @@ GameObject:
   - component: {fileID: 373984715}
   - component: {fileID: 373984719}
   - component: {fileID: 373984720}
+  - component: {fileID: 373984721}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -955,6 +985,28 @@ MonoBehaviour:
   mouseSensitivity: 2
   cameraTransform: {fileID: 0}
   maxLookAngle: 85
+--- !u!114 &373984721
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 373984714}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4309795638f5be644b2642af54af1b4e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::WeaponHandler
+  cameraTransform: {fileID: 0}
+  mouseSensitivity: 2
+  maxLookAngle: 85
+  invertY: 0
+  weaponHolder: {fileID: 0}
+  dropKey: 103
+  pickupCooldown: 1
+  damage: 25
+  fireRate: 0.25
+  shootRange: 100
 --- !u!1 &410087039
 GameObject:
   m_ObjectHideFlags: 0
@@ -7773,6 +7825,37 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 202158241}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1409900254
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1409900255}
+  m_Layer: 0
+  m_Name: WeaponHolder
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1409900255
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1409900254}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0.35, y: -0.25, z: 0.6}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 330585546}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1488730036
 GameObject:
