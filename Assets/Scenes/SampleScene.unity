@@ -141,15 +141,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 401b682f808689f408428d1993b21c97, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 6.931
+      value: 6.3350153
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 401b682f808689f408428d1993b21c97, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 2.7269
+      value: 2.7278583
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 401b682f808689f408428d1993b21c97, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -2.888
+      value: -2.887913
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 401b682f808689f408428d1993b21c97, type: 3}
       propertyPath: m_LocalRotation.w
@@ -157,15 +157,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 401b682f808689f408428d1993b21c97, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0
+      value: 0.000000007902533
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 401b682f808689f408428d1993b21c97, type: 3}
       propertyPath: m_LocalRotation.y
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 401b682f808689f408428d1993b21c97, type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0
+      value: 0.0000000026341775
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 401b682f808689f408428d1993b21c97, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -983,7 +983,7 @@ MonoBehaviour:
   gravity: -9.81
   jumpHeight: 1.5
   mouseSensitivity: 2
-  cameraTransform: {fileID: 0}
+  cameraTransform: {fileID: 330585546}
   maxLookAngle: 85
 --- !u!114 &373984721
 MonoBehaviour:
@@ -997,11 +997,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4309795638f5be644b2642af54af1b4e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::WeaponHandler
-  cameraTransform: {fileID: 0}
+  cameraTransform: {fileID: 330585546}
   mouseSensitivity: 2
   maxLookAngle: 85
   invertY: 0
-  weaponHolder: {fileID: 0}
+  weaponHolder: {fileID: 1409900255}
   dropKey: 103
   pickupCooldown: 1
   damage: 25
@@ -7850,13 +7850,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1409900254}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.35, y: -0.25, z: 0.6}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalRotation: {x: 0.5, y: -0.5, z: -0.5, w: -0.5}
+  m_LocalPosition: {x: 0, y: -0.25, z: 0.8}
+  m_LocalScale: {x: 0.25, y: 0.25, z: 0.25}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 330585546}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 270, y: 90, z: 0}
 --- !u!1 &1488730036
 GameObject:
   m_ObjectHideFlags: 0
