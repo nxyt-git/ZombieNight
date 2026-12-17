@@ -128,7 +128,13 @@ public class WeaponHandler : MonoBehaviour
         {
             Debug.Log("Trafiono w: " + hit.transform.name);
 
-            if (hit.rigidbody != null)
+            // Zadaj obrażenia, jeśli trafiony obiekt (lub jego rodzic) ma Health
+            Health health = hit.collider.GetComponentInParent<Health>();
+            if (health != null)
+            {
+                health.TakeDamage(damage);
+            }
+            else if (hit.rigidbody != null)
             {
                 hit.rigidbody.AddForce(-hit.normal * 300f);
             }
