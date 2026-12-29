@@ -111,3 +111,6 @@ InitTestScene*.unity*
 =======
 /[Aa]ssets/[Ss]ceneDependencyCache*
 >>>>>>> master
+Assets/ObjectiveEnvironment_Assets/Realistic Terrain Textures Lite/Scenes/TerrainDATA/Terrain.asset
+Assets/ObjectiveEnvironment_Assets/Realistic Terrain Textures Lite/Textures/Ground001.tif
+Assets/ObjectiveEnvironment_Assets/Realistic Terrain Textures Lite/Textures/Ground001_N.png
